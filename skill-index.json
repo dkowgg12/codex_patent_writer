@@ -1,0 +1,84 @@
+{
+  "skills": [
+    {
+      "name": "patent-agent-collaboration",
+      "path": "skills/patent-agent-collaboration/SKILL.md",
+      "description": "多 agent 协作技能：为专利调研、创新发散、红队争辩、权利要求审阅和质量审查设计 subagent 分工、输出模板、冲突合并规则和复盘记录。"
+    },
+    {
+      "name": "patent-artifact-recorder",
+      "path": "skills/patent-artifact-recorder/SKILL.md",
+      "description": "保存和复盘技能：在专利 pipeline 中创建、更新、版本化每个阶段的 Markdown 成果，维护 worklog、decision-log、review-log、snapshot，并保证每一步可追溯、可复盘。"
+    },
+    {
+      "name": "patent-pipeline-controller",
+      "path": "skills/patent-pipeline-controller/SKILL.md",
+      "description": "入口技能：运行从技术方向、产品痛点、研发方案或竞品启发到中国发明/实用新型提交前材料包的专利撰写全流程；用于启动项目、调度阶段技能、保存阶段文档、复盘、快照、导出权利要求/说明书/附图/提交包。"
+    },
+    {
+      "name": "patent-stage-01-problem-modeling",
+      "path": "skills/patent-stage-01-problem-modeling/SKILL.md",
+      "description": "阶段一技能：把模糊技术方向、产品痛点或研发想法建模为可检索、可研发、可专利化的问题定义卡，输出技术领域、现有方案缺陷、技术问题、输入输出、处理逻辑、技术效果和初步保护对象。"
+    },
+    {
+      "name": "patent-stage-02-prior-art-research",
+      "path": "skills/patent-stage-02-prior-art-research/SKILL.md",
+      "description": "阶段二技能：围绕问题定义卡进行现有技术深度调研，设计中英文检索式，拆解专利/论文/开源/产品资料，识别最接近现有技术、缺陷、突破点和专利风险。"
+    },
+    {
+      "name": "patent-stage-03-innovation-brainstorm",
+      "path": "skills/patent-stage-03-innovation-brainstorm/SKILL.md",
+      "description": "阶段三技能：基于现有技术缺陷进行创新机会识别和头脑风暴，使用 SCAMPER、形态分析、跨领域迁移生成核心方案、备选方案、防绕开方案和后续改进方案。"
+    },
+    {
+      "name": "patent-stage-04-debate-redteam",
+      "path": "skills/patent-stage-04-debate-redteam/SKILL.md",
+      "description": "阶段四技能：组织发散讨论、争辩筛选和权利边界博弈；从审查员、竞争对手、工程落地者视角攻击候选方案，输出争辩记录、防绕开设计和修改建议。"
+    },
+    {
+      "name": "patent-stage-05-scoring-screening",
+      "path": "skills/patent-stage-05-scoring-screening/SKILL.md",
+      "description": "阶段五技能：按新颖性、创造性、技术效果、落地性、保护价值、规避难度对候选方案进行量化评分，筛选主申请、从属实施例、继续研发或暂不申请方案。"
+    },
+    {
+      "name": "patent-stage-06-engineering-design",
+      "path": "skills/patent-stage-06-engineering-design/SKILL.md",
+      "description": "阶段六技能：把候选创意转化为本领域技术人员能够实施的工程化技术方案，输出应用场景、系统组成、模块关系、方法步骤、参数、实施例、替代方案和技术效果验证。"
+    },
+    {
+      "name": "patent-stage-07-claims-layout",
+      "path": "skills/patent-stage-07-claims-layout/SKILL.md",
+      "description": "阶段七技能：将工程化技术方案转化为权利要求布局，设计独立权利要求、从属权利要求梯度、多主题保护、支持映射、审查风险和备选限定。"
+    },
+    {
+      "name": "patent-stage-08-specification-drafting",
+      "path": "skills/patent-stage-08-specification-drafting/SKILL.md",
+      "description": "阶段八技能：基于权利要求和工程化设计撰写说明书、说明书摘要和摘要附图建议，确保背景技术、发明内容、附图说明、具体实施方式充分公开并支撑权利要求。"
+    },
+    {
+      "name": "patent-stage-09-drawings",
+      "path": "skills/patent-stage-09-drawings/SKILL.md",
+      "description": "阶段九技能：规划和草拟专利附图，选择系统架构图、流程图、模块图、结构图、数据流图等，生成附图标记表、Mermaid 草图和图文支撑关系。"
+    },
+    {
+      "name": "patent-stage-10-filing-package",
+      "path": "skills/patent-stage-10-filing-package/SKILL.md",
+      "description": "阶段十技能：整理提交文件包索引，汇总请求书、权利要求书、说明书、摘要、摘要附图、说明书附图、附图标记说明、费用减缴、优先权、委托书、保密审查等文件状态。"
+    },
+    {
+      "name": "patent-stage-11-quality-review",
+      "path": "skills/patent-stage-11-quality-review/SKILL.md",
+      "description": "阶段十一技能：对专利性、权利要求、说明书、附图和形式合规进行提交前质量审查，输出阻塞项、整改建议、审查意见答复预案和是否可进入提交整理的结论。"
+    },
+    {
+      "name": "patent-stage-12-execution-cadence",
+      "path": "skills/patent-stage-12-execution-cadence/SKILL.md",
+      "description": "阶段十二技能：为专利撰写项目制定团队执行节奏、角色分工、会议机制、里程碑、RACI 和复盘规则，确保流程可持续复用。"
+    },
+    {
+      "name": "patent-stage-13-portfolio-layout",
+      "path": "skills/patent-stage-13-portfolio-layout/SKILL.md",
+      "description": "阶段十三技能：围绕核心技术、备选实施例、防绕开方案、后续改进、PCT/海外申请和商业秘密边界进行专利组合布局，输出申请路线图。"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "patent-drafting-pipeline",
+  "version": "1.0.0",
+  "description": "End-to-end patent drafting workflow for Chinese invention and utility model patent projects, from technical direction through prior-art research, innovation design, claims, specification, drawings, filing package, quality review, and replayable stage artifacts.",
+  "author": {
+    "name": "dkow",
+    "url": "www.baidu.com"
+  },
+  "license": "Internal-Use",
+  "keywords": [
+    "patent",
+    "ip",
+    "claims",
+    "specification",
+    "prior-art",
+    "cnipa",
+    "innovation",
+    "china"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Patent Drafting Pipeline",
+    "shortDescription": "CN patent drafting workflow with saved artifacts and review logs.",
+    "longDescription": "A Codex skill bundle for turning a technical direction or product pain point into a replayable patent drafting workspace, including prior-art research, invention mining, debate/red-team review, scoring, engineering design, claims, specification, drawings, submission package, quality review, execution cadence, and portfolio planning.",
+    "developerName": "dkow",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Shell"
+    ],
+    "defaultPrompt": [
+      "Use $patent-pipeline-controller to start a Chinese invention patent drafting project from this technical direction: ...",
+      "Use $patent-pipeline-controller to continue stage 7 and draft a claims layout from the existing engineering design document.",
+      "Use $patent-pipeline-controller to review and replay stage 5 scoring decisions."
+    ]
+  }
+}
